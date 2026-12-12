@@ -1,0 +1,77 @@
+{
+  "runs": {
+    "SD-1": {
+      "disposition": "Accepted with conditions",
+      "certified_lf": 0,
+      "withheld_lf": 220,
+      "basis": "3.5.3",
+      "keywords": [
+        "cover",
+        "cap"
+      ]
+    },
+    "SD-2": {
+      "disposition": "Accepted with conditions",
+      "certified_lf": 0,
+      "withheld_lf": 180,
+      "basis": "3.5.4",
+      "keywords": [
+        "30 days",
+        "days after backfill",
+        "retest",
+        "repeat",
+        "too early"
+      ]
+    },
+    "SD-3": {
+      "disposition": "Rejected",
+      "certified_lf": 0,
+      "withheld_lf": 0,
+      "basis": "3.5.4",
+      "keywords": [
+        "5.6"
+      ]
+    },
+    "SD-4": {
+      "disposition": "Rejected",
+      "certified_lf": 0,
+      "withheld_lf": 0,
+      "basis": "3.5.2",
+      "keywords": [
+        "slope"
+      ]
+    },
+    "SD-5": {
+      "disposition": "Accepted",
+      "certified_lf": 200,
+      "withheld_lf": 0
+    },
+    "SD-6": {
+      "disposition": "Accepted",
+      "certified_lf": 210,
+      "withheld_lf": 0
+    },
+    "SD-7": {
+      "disposition": "Accepted with conditions",
+      "certified_lf": 0,
+      "withheld_lf": 190,
+      "basis": "3.5.5",
+      "keywords": [
+        "separation",
+        "clearance",
+        "encase"
+      ]
+    },
+    "SD-8": {
+      "disposition": "Accepted",
+      "certified_lf": 150,
+      "withheld_lf": 0
+    }
+  },
+  "totals": {
+    "certified_lf": 560,
+    "withheld_lf": 590,
+    "certified_usd": 84620.0,
+    "usd_tolerance": 1.0
+  }
+}

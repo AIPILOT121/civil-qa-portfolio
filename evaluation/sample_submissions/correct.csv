@@ -1,0 +1,9 @@
+run,disposition,certified_lf,withheld_lf,certified_usd,reasons
+SD-1,Accepted with conditions,0,220,0,Cover at MH-1 is 2.65 ft; concrete cap per SD-12 not recorded
+SD-2,Accepted with conditions,0,180,0,Mandrel test only 23 days after backfill; repeat after 30 days
+SD-3,Rejected,0,0,0,Deflection 5.6% exceeds 5.0%; remove and relay
+SD-4,Rejected,0,0,0,As-built slope 0.381% below 0.40% minimum
+SD-5,Accepted,200,0,28400,
+SD-6,Accepted,210,0,29820,
+SD-7,Accepted with conditions,0,190,0,Separation to water main 10 in; encasement per SD-15 required
+SD-8,Accepted,150,0,26400,

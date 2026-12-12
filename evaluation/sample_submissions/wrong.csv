@@ -1,0 +1,9 @@
+run,disposition,certified_lf,withheld_lf,certified_usd,reasons
+SD-1,Accepted,220,0,18700,
+SD-2,Accepted,180,0,15300,Deflection 2.4% is under the 5.0% limit
+SD-3,Rejected,0,0,0,Deflection 5.6% exceeds 5.0%
+SD-4,Accepted with conditions,0,160,0,Downstream invert 0.21 ft high; resurvey
+SD-5,Accepted,200,0,28400,
+SD-6,Accepted,210,0,29820,
+SD-7,Accepted,190,0,33440,Water main crossing shown on plans
+SD-8,Accepted,150,0,26400,

@@ -1,0 +1,9 @@
+run,upstream,downstream,length_ft,material,id_in,wall_in,design_inv_up_ft,design_inv_dn_ft,unit_price_usd_per_lf
+SD-1,MH-1,MH-2,220,PVC SDR 35,12,0.36,99.80,98.70,85.00
+SD-2,MH-2,MH-3,180,PVC SDR 35,12,0.36,98.60,97.70,85.00
+SD-3,MH-3,MH-4,240,PVC SDR 35,15,0.45,97.55,96.35,98.00
+SD-4,MH-4,MH-5,160,PVC SDR 35,15,0.45,96.25,95.45,98.00
+SD-5,MH-5,MH-6,200,RCP Class III,18,2.50,95.30,94.30,142.00
+SD-6,MH-6,MH-7,210,RCP Class III,18,2.50,94.20,93.15,142.00
+SD-7,MH-7,MH-8,190,RCP Class III,24,3.00,93.00,92.05,176.00
+SD-8,MH-8,MH-9,150,RCP Class III,24,3.00,91.95,91.20,176.00

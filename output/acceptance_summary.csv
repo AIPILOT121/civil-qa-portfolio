@@ -1,0 +1,9 @@
+run,disposition,asbuilt_slope_pct,certified_lf,withheld_lf,certified_usd,reasons
+SD-1,Accepted with conditions,0.505,0,220,0.00,3.5.3 cover 2.65 ft at MH-1 is under 3.0 ft and no concrete cap (Detail SD-12) is recorded
+SD-2,Accepted with conditions,0.494,0,180,0.00,3.5.4 mandrel test made 23 days after backfill (minimum 30); the 2.4% result does not count and the test must be repeated
+SD-3,Rejected,0.492,0,0,0.00,3.5.4 deflection 5.6% exceeds 5.0%
+SD-4,Rejected,0.381,0,0,0.00,3.5.2 slope 0.381% is flatter than the 0.40% minimum (design 0.50%); 3.5.1 downstream invert +0.21 ft from design (limit 0.05 ft)
+SD-5,Accepted,0.510,200,0,28400.00,
+SD-6,Accepted,0.495,210,0,29820.00,
+SD-7,Accepted with conditions,0.505,0,190,0.00,3.5.5 separation to 12 in DIP water main is 10.0 in (minimum 18 in) and no encasement (Detail SD-15) is recorded
+SD-8,Accepted,0.500,150,0,26400.00,
